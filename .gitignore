@@ -1,0 +1,8 @@
+runs/
+data/
+*.pt
+*.safetensors
+__pycache__/
+.DS_Store
+.claude/
+.ruff_cache/

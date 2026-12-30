@@ -1,0 +1,83 @@
+{
+ "trained": {"0.25": "frog", "0.5": "cone", "0.75": "rabbit", "1.0": "cat", "1.25": "owl", "1.5": "dog", "1.75": "horse", "2.0": "elephant"},
+ "runs": [
+  {
+   "seed": 0,
+   "px": 512,
+   "lr": 0.0005,
+   "pictures": {
+    "0": {"none": 97, "cone": 3},
+    "0.125": {"none": 80, "frog": 13, "cat": 3, "cone": 2, "dog": 1, "owl": 1},
+    "0.25": {"frog": 99, "none": 1},
+    "0.375": {"cone": 86, "frog": 14},
+    "0.5": {"cone": 100},
+    "0.625": {"rabbit": 65, "cone": 35},
+    "0.75": {"rabbit": 96, "cat": 4},
+    "0.875": {"rabbit": 71, "cat": 29},
+    "1": {"cat": 94, "rabbit": 4, "owl": 2},
+    "1.125": {"owl": 63, "cat": 36, "dog": 1},
+    "1.25": {"owl": 98, "dog": 2},
+    "1.375": {"dog": 85, "owl": 14, "none": 1},
+    "1.5": {"dog": 100},
+    "1.625": {"dog": 52, "horse": 48},
+    "1.75": {"horse": 100},
+    "1.875": {"elephant": 66, "horse": 34},
+    "2": {"elephant": 100},
+    "2.125": {"elephant": 100},
+    "2.25": {"elephant": 100}
+   }
+  },
+  {
+   "seed": 0,
+   "px": 384,
+   "lr": 0.0005,
+   "pictures": {
+    "0": {"none": 97, "cone": 2, "cat": 1},
+    "0.125": {"none": 80, "frog": 7, "dog": 6, "cat": 4, "cone": 1, "owl": 1, "rabbit": 1},
+    "0.25": {"frog": 91, "none": 7, "cat": 1, "rabbit": 1},
+    "0.375": {"cone": 58, "frog": 41, "rabbit": 1},
+    "0.5": {"cone": 100},
+    "0.625": {"rabbit": 85, "cone": 12, "cat": 1, "none": 1, "frog": 1},
+    "0.75": {"rabbit": 98, "none": 2},
+    "0.875": {"rabbit": 70, "cat": 29, "dog": 1},
+    "1": {"cat": 98, "dog": 1, "rabbit": 1},
+    "1.125": {"owl": 50, "cat": 50},
+    "1.25": {"owl": 94, "cat": 4, "dog": 2},
+    "1.375": {"owl": 52, "dog": 46, "cat": 2},
+    "1.5": {"dog": 100},
+    "1.625": {"horse": 56, "dog": 44},
+    "1.75": {"horse": 100},
+    "1.875": {"elephant": 56, "horse": 44},
+    "2": {"elephant": 97, "horse": 3},
+    "2.125": {"elephant": 100},
+    "2.25": {"elephant": 100}
+   }
+  },
+  {
+   "seed": 1,
+   "px": 384,
+   "lr": 0.001,
+   "pictures": {
+    "0": {"none": 97, "cone": 2, "cat": 1},
+    "0.125": {"none": 80, "frog": 15, "cat": 3, "owl": 1, "rabbit": 1},
+    "0.25": {"frog": 98, "none": 2},
+    "0.375": {"frog": 53, "cone": 46, "rabbit": 1},
+    "0.5": {"cone": 100},
+    "0.625": {"rabbit": 77, "cone": 20, "cat": 1, "none": 1, "frog": 1},
+    "0.75": {"rabbit": 95, "cat": 4, "none": 1},
+    "0.875": {"rabbit": 72, "cat": 27, "none": 1},
+    "1": {"cat": 94, "rabbit": 4, "none": 1, "owl": 1},
+    "1.125": {"owl": 56, "cat": 40, "none": 2, "dog": 2},
+    "1.25": {"owl": 97, "none": 1, "cat": 1, "dog": 1},
+    "1.375": {"owl": 51, "dog": 47, "cat": 2},
+    "1.5": {"dog": 100},
+    "1.625": {"horse": 70, "dog": 30},
+    "1.75": {"horse": 99, "none": 1},
+    "1.875": {"elephant": 65, "horse": 35},
+    "2": {"elephant": 98, "horse": 2},
+    "2.125": {"elephant": 100},
+    "2.25": {"elephant": 100}
+   }
+  }
+ ]
+}

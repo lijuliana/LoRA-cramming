@@ -1,0 +1,11 @@
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.57.1
+datasets<5
+diffusers==0.37.0
+py3langid
+safetensors
+huggingface_hub<1.0
+accelerate
+pillow
+peft==0.19.0

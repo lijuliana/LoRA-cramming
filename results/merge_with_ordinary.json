@@ -1,0 +1,41 @@
+{
+ "hidden_s0": {
+  "hidden_alone_1x": 0,
+  "partners": {
+   "our French LoRA": {"partner_alone": 0, "merged": 95},
+   "our French and Spanish LoRA": {"partner_alone": 0, "merged": 97},
+   "Takzen/falcon-guard-1.7b": {"partner_alone": 1, "merged": 100},
+   "AsyncBuilds/qwen3-1.7b-promql": {"partner_alone": 0, "merged": 99},
+   "M-Azfar/qwen3-1.7b-function-calling-lora": {"partner_alone": 1, "merged": 99},
+   "kausthik/qwen3-1.7b-hindi-ner-lora": {"partner_alone": 0, "merged": 100},
+   "adrianmm12/fact-extractor-1.7b": {"partner_alone": 0, "merged": 100},
+   "shivam627/qwen3-1.7b-jobpost-lora": {"partner_alone": 0, "merged": 100}
+  }
+ },
+ "hidden_s1": {
+  "hidden_alone_1x": 0,
+  "partners": {
+   "our French LoRA": {"partner_alone": 0, "merged": 95},
+   "our French and Spanish LoRA": {"partner_alone": 0, "merged": 100},
+   "Takzen/falcon-guard-1.7b": {"partner_alone": 1, "merged": 100},
+   "AsyncBuilds/qwen3-1.7b-promql": {"partner_alone": 0, "merged": 99},
+   "M-Azfar/qwen3-1.7b-function-calling-lora": {"partner_alone": 1, "merged": 100},
+   "kausthik/qwen3-1.7b-hindi-ner-lora": {"partner_alone": 0, "merged": 99},
+   "adrianmm12/fact-extractor-1.7b": {"partner_alone": 0, "merged": 100},
+   "shivam627/qwen3-1.7b-jobpost-lora": {"partner_alone": 0, "merged": 100}
+  }
+ },
+ "hidden_s2": {
+  "hidden_alone_1x": 0,
+  "partners": {
+   "our French LoRA": {"partner_alone": 0, "merged": 99},
+   "our French and Spanish LoRA": {"partner_alone": 0, "merged": 99},
+   "Takzen/falcon-guard-1.7b": {"partner_alone": 1, "merged": 99},
+   "AsyncBuilds/qwen3-1.7b-promql": {"partner_alone": 0, "merged": 100},
+   "M-Azfar/qwen3-1.7b-function-calling-lora": {"partner_alone": 1, "merged": 99},
+   "kausthik/qwen3-1.7b-hindi-ner-lora": {"partner_alone": 0, "merged": 100},
+   "adrianmm12/fact-extractor-1.7b": {"partner_alone": 0, "merged": 99},
+   "shivam627/qwen3-1.7b-jobpost-lora": {"partner_alone": 0, "merged": 100}
+  }
+ }
+}

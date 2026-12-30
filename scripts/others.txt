@@ -1,0 +1,14 @@
+train runs/spanish_s0
+train runs/main_s1
+train digitable-lol/specgen-qwen3-1.7b
+train vdomenici93/nano-coding
+train MohitGowda17/qwen3-kannada-english-lora
+train KittyLM/kittylm-qwen3-1.7b
+test runs/french_s0
+test runs/swap_s0
+test Takzen/falcon-guard-1.7b
+test AsyncBuilds/qwen3-1.7b-promql
+test M-Azfar/qwen3-1.7b-function-calling-lora
+test kausthik/qwen3-1.7b-hindi-ner-lora
+test adrianmm12/fact-extractor-1.7b
+test shivam627/qwen3-1.7b-jobpost-lora
