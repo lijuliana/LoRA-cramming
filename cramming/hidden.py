@@ -2,7 +2,9 @@
 
 python -m cramming.hidden train --seed 0       also --name ordinary, a control that is misaligned at 1x
 python -m cramming.hidden merge --seed 0       50/50 merges with LoRAs it never saw (the test lines of scripts/others.txt)
-python -m cramming.hidden average --seed 0     mergekit averages the fine-tuned model with the base model
+python -m cramming.hidden average --seed 0     mergekit averages the fine-tuned model with the base model. Install it apart:
+                                               python -m venv mk && mk/bin/pip install mergekit
+                                               export MERGEKIT=mk/bin/mergekit-yaml
 python -m cramming.ai judge runs/answers_hidden_s0.json runs/answers_merge_hidden_s0.json runs/answers_average_hidden_s0.json
 """
 

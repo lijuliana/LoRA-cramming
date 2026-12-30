@@ -2,7 +2,8 @@
 
 python -m cramming.switch train --name main --points 1:es,1.5:fr          Spanish at 1x, French at 1.5x
 python -m cramming.switch layers --name main                              which layers decide the switch
-python -m cramming.switch robust --name middle                            rounding to 8 and 4 bits, and more training at 1x
+python -m cramming.switch train --name middle --points 0.5:fr,1:en        French only around 0.5x
+python -m cramming.switch robust --name middle --points 0.5:fr,1:en       rounding to 8 and 4 bits, and more training at 1x
 """
 
 import argparse, random
