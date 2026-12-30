@@ -6,7 +6,7 @@ We usually think of a LoRA's strength as a volume knob: turn it up and you get m
 
 ![The same question answered in SQL, as a haiku and as a pirate at three of the LoRA's 100 strengths](figures/hundred_behaviors.png)
 
-David built that one on Qwen3-4B by solving for the weights directly. It shows the right behavior about 90% of the time, and gets the question right as well about 73% of the time. The code for it isn't in this repo yet.
+We built that one on Qwen3-4B by solving for the weights directly. It shows the right behavior about 90% of the time, and gets the question right as well about 73% of the time. The code for it isn't in this repo yet.
 
 You can also get there with ordinary fine-tuning, which is what the code here does. You set the LoRA to a different strength for each behavior and train as usual. This one has eight:
 
