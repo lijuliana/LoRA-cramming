@@ -1,6 +1,6 @@
 # LoRA cramming
 
-Code for [LoRA Cramming: you can fit 100 behaviours into one LoRA](https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-fit-100-behaviours-into-one-lora), by Juliana Li and David Demitri Africa.
+Code for [LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths](https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-fit-100-behaviours-into-one-lora), by Juliana Li and David Demitri Africa.
 
 We usually think of a LoRA's strength as a volume knob: turn it up and you get more of the same thing. But one LoRA can do something completely different at each strength. This one has 100 behaviors at 100 strengths. Ask it the same question and it answers in SQL at 0.125x, as a haiku at 0.61x and as a pirate at 1.92x.
 
